@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Task Management System</h1>
+
+        <form id="task-form">
+            <input type="hidden" id="task-id">
+            <input type="text" id="task-title" placeholder="Task title" required maxlength="200">
+            <textarea id="task-desc" placeholder="Description (optional)" rows="2"></textarea>
+            <select id="task-status">
+                <option value="pending">Pending</option>
+                <option value="in_progress">In Progress</option>
+                <option value="done">Done</option>
+            </select>
+            <div class="form-buttons">
+                <button type="submit" id="submit-btn">Add Task</button>
+                <button type="button" id="cancel-btn" class="hidden" onclick="cancelEdit()">Cancel</button>
+            </div>
+        </form>
+
+        <div id="tasks-list"></div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
